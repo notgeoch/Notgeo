@@ -1,0 +1,692 @@
+[
+ {
+  "zona": "11",
+  "distrito": "4",
+  "ndvi": 0.2656,
+  "frac_verde": 0.224
+ },
+ {
+  "zona": "1",
+  "distrito": "4",
+  "ndvi": 0.4597,
+  "frac_verde": 0.5886
+ },
+ {
+  "zona": "8",
+  "distrito": "4",
+  "ndvi": 0.5232,
+  "frac_verde": 0.6771
+ },
+ {
+  "zona": "1",
+  "distrito": "17",
+  "ndvi": 0.3414,
+  "frac_verde": 0.3774
+ },
+ {
+  "zona": "3",
+  "distrito": "4",
+  "ndvi": 0.6162,
+  "frac_verde": 0.8148
+ },
+ {
+  "zona": "9",
+  "distrito": "4",
+  "ndvi": 0.3868,
+  "frac_verde": 0.4205
+ },
+ {
+  "zona": "2",
+  "distrito": "4",
+  "ndvi": 0.4395,
+  "frac_verde": 0.4681
+ },
+ {
+  "zona": "4",
+  "distrito": "4",
+  "ndvi": 0.4377,
+  "frac_verde": 0.5414
+ },
+ {
+  "zona": "2",
+  "distrito": "12",
+  "ndvi": 0.6316,
+  "frac_verde": 0.8434
+ },
+ {
+  "zona": "3",
+  "distrito": "14",
+  "ndvi": 0.4052,
+  "frac_verde": 0.4242
+ },
+ {
+  "zona": "1",
+  "distrito": "12",
+  "ndvi": 0.5498,
+  "frac_verde": 0.7074
+ },
+ {
+  "zona": "3",
+  "distrito": "12",
+  "ndvi": 0.5925,
+  "frac_verde": 0.7516
+ },
+ {
+  "zona": "1",
+  "distrito": "13",
+  "ndvi": 0.4332,
+  "frac_verde": 0.5078
+ },
+ {
+  "zona": "13",
+  "distrito": "17",
+  "ndvi": 0.2952,
+  "frac_verde": 0.2414
+ },
+ {
+  "zona": "1",
+  "distrito": "14",
+  "ndvi": 0.5837,
+  "frac_verde": 0.7181
+ },
+ {
+  "zona": "7",
+  "distrito": "17",
+  "ndvi": 0.2372,
+  "frac_verde": 0.1319
+ },
+ {
+  "zona": "5",
+  "distrito": "17",
+  "ndvi": 0.2206,
+  "frac_verde": 0.111
+ },
+ {
+  "zona": "4",
+  "distrito": "17",
+  "ndvi": 0.2388,
+  "frac_verde": 0.1407
+ },
+ {
+  "zona": "2",
+  "distrito": "5",
+  "ndvi": 0.2701,
+  "frac_verde": 0.2034
+ },
+ {
+  "zona": "8",
+  "distrito": "17",
+  "ndvi": 0.3092,
+  "frac_verde": 0.2726
+ },
+ {
+  "zona": "12",
+  "distrito": "17",
+  "ndvi": 0.3067,
+  "frac_verde": 0.2916
+ },
+ {
+  "zona": "2",
+  "distrito": "13",
+  "ndvi": 0.2044,
+  "frac_verde": 0.114
+ },
+ {
+  "zona": "11",
+  "distrito": "17",
+  "ndvi": 0.2198,
+  "frac_verde": 0.1098
+ },
+ {
+  "zona": "3",
+  "distrito": "17",
+  "ndvi": 0.2508,
+  "frac_verde": 0.1643
+ },
+ {
+  "zona": "10",
+  "distrito": "17",
+  "ndvi": 0.4153,
+  "frac_verde": 0.4694
+ },
+ {
+  "zona": "3",
+  "distrito": "13",
+  "ndvi": 0.2062,
+  "frac_verde": 0.1302
+ },
+ {
+  "zona": "3",
+  "distrito": "5",
+  "ndvi": 0.4299,
+  "frac_verde": 0.4408
+ },
+ {
+  "zona": "1",
+  "distrito": "3",
+  "ndvi": 0.2503,
+  "frac_verde": 0.2198
+ },
+ {
+  "zona": "2",
+  "distrito": "3",
+  "ndvi": 0.2053,
+  "frac_verde": 0.1342
+ },
+ {
+  "zona": "6",
+  "distrito": "5",
+  "ndvi": 0.5123,
+  "frac_verde": 0.5783
+ },
+ {
+  "zona": "1",
+  "distrito": "15",
+  "ndvi": 0.5226,
+  "frac_verde": 0.6569
+ },
+ {
+  "zona": "4",
+  "distrito": "5",
+  "ndvi": 0.3715,
+  "frac_verde": 0.3638
+ },
+ {
+  "zona": "3",
+  "distrito": "3",
+  "ndvi": 0.2729,
+  "frac_verde": 0.2353
+ },
+ {
+  "zona": "5",
+  "distrito": "5",
+  "ndvi": 0.4015,
+  "frac_verde": 0.4257
+ },
+ {
+  "zona": "1",
+  "distrito": "16",
+  "ndvi": 0.3028,
+  "frac_verde": 0.2461
+ },
+ {
+  "zona": "7",
+  "distrito": "16",
+  "ndvi": 0.4057,
+  "frac_verde": 0.4242
+ },
+ {
+  "zona": "1",
+  "distrito": "2",
+  "ndvi": 0.1799,
+  "frac_verde": 0.0844
+ },
+ {
+  "zona": "3",
+  "distrito": "2",
+  "ndvi": 0.2637,
+  "frac_verde": 0.2025
+ },
+ {
+  "zona": "1",
+  "distrito": "8",
+  "ndvi": 0.2928,
+  "frac_verde": 0.2781
+ },
+ {
+  "zona": "7",
+  "distrito": "5",
+  "ndvi": 0.2529,
+  "frac_verde": 0.1292
+ },
+ {
+  "zona": "2",
+  "distrito": "8",
+  "ndvi": 0.308,
+  "frac_verde": 0.2867
+ },
+ {
+  "zona": "2",
+  "distrito": "15",
+  "ndvi": 0.484,
+  "frac_verde": 0.5898
+ },
+ {
+  "zona": "2",
+  "distrito": "2",
+  "ndvi": 0.1964,
+  "frac_verde": 0.2015
+ },
+ {
+  "zona": "2",
+  "distrito": "6",
+  "ndvi": 0.4801,
+  "frac_verde": 0.5848
+ },
+ {
+  "zona": "4",
+  "distrito": "2",
+  "ndvi": 0.3245,
+  "frac_verde": 0.3498
+ },
+ {
+  "zona": "1",
+  "distrito": "1",
+  "ndvi": 0.3293,
+  "frac_verde": 0.3449
+ },
+ {
+  "zona": "3",
+  "distrito": "15",
+  "ndvi": 0.224,
+  "frac_verde": 0.1213
+ },
+ {
+  "zona": "5",
+  "distrito": "16",
+  "ndvi": 0.4093,
+  "frac_verde": 0.4358
+ },
+ {
+  "zona": "4",
+  "distrito": "15",
+  "ndvi": 0.2631,
+  "frac_verde": 0.1997
+ },
+ {
+  "zona": "7",
+  "distrito": "15",
+  "ndvi": 0.3951,
+  "frac_verde": 0.4161
+ },
+ {
+  "zona": "1",
+  "distrito": "6",
+  "ndvi": 0.4241,
+  "frac_verde": 0.4361
+ },
+ {
+  "zona": "4",
+  "distrito": "1",
+  "ndvi": 0.2006,
+  "frac_verde": 0.1567
+ },
+ {
+  "zona": "6",
+  "distrito": "16",
+  "ndvi": 0.3577,
+  "frac_verde": 0.3772
+ },
+ {
+  "zona": "6",
+  "distrito": "15",
+  "ndvi": 0.4661,
+  "frac_verde": 0.5547
+ },
+ {
+  "zona": "2",
+  "distrito": "9",
+  "ndvi": 0.2593,
+  "frac_verde": 0.2235
+ },
+ {
+  "zona": "4",
+  "distrito": "16",
+  "ndvi": 0.4538,
+  "frac_verde": 0.5411
+ },
+ {
+  "zona": "4",
+  "distrito": "11",
+  "ndvi": 0.2602,
+  "frac_verde": 0.1715
+ },
+ {
+  "zona": "5",
+  "distrito": "15",
+  "ndvi": 0.338,
+  "frac_verde": 0.3149
+ },
+ {
+  "zona": "5",
+  "distrito": "10",
+  "ndvi": 0.3003,
+  "frac_verde": 0.2672
+ },
+ {
+  "zona": "6",
+  "distrito": "11",
+  "ndvi": 0.24,
+  "frac_verde": 0.1519
+ },
+ {
+  "zona": "1",
+  "distrito": "11",
+  "ndvi": 0.2986,
+  "frac_verde": 0.2597
+ },
+ {
+  "zona": "2",
+  "distrito": "10",
+  "ndvi": 0.5295,
+  "frac_verde": 0.6264
+ },
+ {
+  "zona": "5",
+  "distrito": "11",
+  "ndvi": 0.2379,
+  "frac_verde": 0.1437
+ },
+ {
+  "zona": "1",
+  "distrito": "18",
+  "ndvi": 0.3134,
+  "frac_verde": 0.286
+ },
+ {
+  "zona": "3",
+  "distrito": "11",
+  "ndvi": 0.2643,
+  "frac_verde": 0.1822
+ },
+ {
+  "zona": "4",
+  "distrito": "18",
+  "ndvi": 0.5601,
+  "frac_verde": 0.6671
+ },
+ {
+  "zona": "2",
+  "distrito": "11",
+  "ndvi": 0.3116,
+  "frac_verde": 0.2674
+ },
+ {
+  "zona": "5",
+  "distrito": "18",
+  "ndvi": 0.4031,
+  "frac_verde": 0.43
+ },
+ {
+  "zona": "4",
+  "distrito": "10",
+  "ndvi": 0.2967,
+  "frac_verde": 0.2461
+ },
+ {
+  "zona": "3",
+  "distrito": "10",
+  "ndvi": 0.3898,
+  "frac_verde": 0.4113
+ },
+ {
+  "zona": "1",
+  "distrito": "7",
+  "ndvi": 0.3425,
+  "frac_verde": 0.3341
+ },
+ {
+  "zona": "2",
+  "distrito": "21",
+  "ndvi": 0.3458,
+  "frac_verde": 0.3286
+ },
+ {
+  "zona": "3",
+  "distrito": "18",
+  "ndvi": 0.3078,
+  "frac_verde": 0.263
+ },
+ {
+  "zona": "2",
+  "distrito": "7",
+  "ndvi": 0.2849,
+  "frac_verde": 0.2944
+ },
+ {
+  "zona": "1",
+  "distrito": "20",
+  "ndvi": 0.4366,
+  "frac_verde": 0.4792
+ },
+ {
+  "zona": "4",
+  "distrito": "6",
+  "ndvi": 0.4518,
+  "frac_verde": 0.5714
+ },
+ {
+  "zona": "1",
+  "distrito": "21",
+  "ndvi": 0.3998,
+  "frac_verde": 0.402
+ },
+ {
+  "zona": "1",
+  "distrito": "19",
+  "ndvi": 0.439,
+  "frac_verde": 0.4699
+ },
+ {
+  "zona": "2",
+  "distrito": "19",
+  "ndvi": 0.3201,
+  "frac_verde": 0.2864
+ },
+ {
+  "zona": "2",
+  "distrito": "20",
+  "ndvi": 0.3342,
+  "frac_verde": 0.3044
+ },
+ {
+  "zona": "3",
+  "distrito": "19",
+  "ndvi": 0.4284,
+  "frac_verde": 0.4673
+ },
+ {
+  "zona": "3",
+  "distrito": "7",
+  "ndvi": 0.4502,
+  "frac_verde": 0.5123
+ },
+ {
+  "zona": "3",
+  "distrito": "21",
+  "ndvi": 0.5241,
+  "frac_verde": 0.586
+ },
+ {
+  "zona": "4",
+  "distrito": "20",
+  "ndvi": 0.276,
+  "frac_verde": 0.1991
+ },
+ {
+  "zona": "3",
+  "distrito": "20",
+  "ndvi": 0.4623,
+  "frac_verde": 0.5216
+ },
+ {
+  "zona": "4",
+  "distrito": "21",
+  "ndvi": 0.4008,
+  "frac_verde": 0.41
+ },
+ {
+  "zona": "4",
+  "distrito": "7",
+  "ndvi": 0.4628,
+  "frac_verde": 0.4939
+ },
+ {
+  "zona": "7",
+  "distrito": "7",
+  "ndvi": 0.2958,
+  "frac_verde": 0.2424
+ },
+ {
+  "zona": "6",
+  "distrito": "7",
+  "ndvi": 0.3129,
+  "frac_verde": 0.2617
+ },
+ {
+  "zona": "3",
+  "distrito": "1",
+  "ndvi": 0.1004,
+  "frac_verde": 0.0107
+ },
+ {
+  "zona": "2",
+  "distrito": "1",
+  "ndvi": 0.1256,
+  "frac_verde": 0.0694
+ },
+ {
+  "zona": "5",
+  "distrito": "6",
+  "ndvi": 0.3452,
+  "frac_verde": 0.3317
+ },
+ {
+  "zona": "1",
+  "distrito": "9",
+  "ndvi": 0.1986,
+  "frac_verde": 0.09
+ },
+ {
+  "zona": "1",
+  "distrito": "10",
+  "ndvi": 0.2482,
+  "frac_verde": 0.188
+ },
+ {
+  "zona": "4",
+  "distrito": "13",
+  "ndvi": 0.2712,
+  "frac_verde": 0.2483
+ },
+ {
+  "zona": "2",
+  "distrito": "16",
+  "ndvi": 0.303,
+  "frac_verde": 0.2653
+ },
+ {
+  "zona": "8",
+  "distrito": "16",
+  "ndvi": 0.3097,
+  "frac_verde": 0.2881
+ },
+ {
+  "zona": "14",
+  "distrito": "17",
+  "ndvi": 0.3054,
+  "frac_verde": 0.2713
+ },
+ {
+  "zona": "2",
+  "distrito": "18",
+  "ndvi": 0.2818,
+  "frac_verde": 0.2695
+ },
+ {
+  "zona": "5",
+  "distrito": "4",
+  "ndvi": 0.3045,
+  "frac_verde": 0.3299
+ },
+ {
+  "zona": "6",
+  "distrito": "4",
+  "ndvi": 0.1722,
+  "frac_verde": 0.1474
+ },
+ {
+  "zona": "7",
+  "distrito": "4",
+  "ndvi": 0.3418,
+  "frac_verde": 0.3918
+ },
+ {
+  "zona": "10",
+  "distrito": "4",
+  "ndvi": 0.3241,
+  "frac_verde": 0.3387
+ },
+ {
+  "zona": "3",
+  "distrito": "9",
+  "ndvi": 0.1095,
+  "frac_verde": 0.0428
+ },
+ {
+  "zona": "4",
+  "distrito": "14",
+  "ndvi": 0.3421,
+  "frac_verde": 0.338
+ },
+ {
+  "zona": "2",
+  "distrito": "14",
+  "ndvi": 0.5006,
+  "frac_verde": 0.6313
+ },
+ {
+  "zona": "6",
+  "distrito": "17",
+  "ndvi": 0.3623,
+  "frac_verde": 0.3693
+ },
+ {
+  "zona": "8",
+  "distrito": "5",
+  "ndvi": 0.4622,
+  "frac_verde": 0.5069
+ },
+ {
+  "zona": "1",
+  "distrito": "5",
+  "ndvi": 0.5507,
+  "frac_verde": 0.684
+ },
+ {
+  "zona": "2",
+  "distrito": "17",
+  "ndvi": 0.3651,
+  "frac_verde": 0.3737
+ },
+ {
+  "zona": "9",
+  "distrito": "17",
+  "ndvi": 0.415,
+  "frac_verde": 0.4687
+ },
+ {
+  "zona": "3",
+  "distrito": "16",
+  "ndvi": 0.4707,
+  "frac_verde": 0.5515
+ },
+ {
+  "zona": "3",
+  "distrito": "6",
+  "ndvi": 0.4082,
+  "frac_verde": 0.5152
+ },
+ {
+  "zona": "5",
+  "distrito": "7",
+  "ndvi": 0.4284,
+  "frac_verde": 0.456
+ },
+ {
+  "zona": "8",
+  "distrito": "7",
+  "ndvi": 0.2804,
+  "frac_verde": 0.2495
+ }
+]
